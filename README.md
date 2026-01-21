@@ -2,9 +2,7 @@
 
 
 
-This project demonstrates basic Git operations including repository initialization,
-
-file creation, staging, committing, and version control management.
+This change was made to simulate collaborative work.
 
 
 
